@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.6;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-nature-green text-white px-6 py-3 rounded-lg font-medium hover:bg-nature-lightGreen transition-colors duration-300;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent border-2 border-nature-green text-nature-green px-6 py-3 rounded-lg font-medium hover:bg-nature-green hover:text-white transition-all duration-300;
+  }
+  
+  .section-padding {
+    @apply py-16 px-4 sm:px-6 lg:px-8;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-nature-green to-nature-lightGreen bg-clip-text text-transparent;
+  }
+}
+
+
